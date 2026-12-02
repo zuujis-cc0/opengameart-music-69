@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.09.00">
+    <object class="MasterBank" id="{a66ebb59-12fa-4687-b673-3e164487193d}">
+        <relationship name="folder">
+            <destination>{74d4f7df-90a7-4beb-b6b5-c516074ed7b2}</destination>
+        </relationship>
+    </object>
+</objects>
